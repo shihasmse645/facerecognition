@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463335162310",
+    "project_id": "facerec-f2f0c",
+    "storage_bucket": "facerec-f2f0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463335162310:android:15be8d9c5fbffe120032c7",
+        "android_client_info": {
+          "package_name": "com.example.facerec"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJT9bYcM1ZoiVrGMPmlB-79hyQ_32HqR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
